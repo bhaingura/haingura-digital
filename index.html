@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Haingura Digital - professional websites for businesses in Namibia, by Benedictus Haingura.">
+  <title>Haingura Digital | Web Developer in Windhoek</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVIGATION -->
+  <header>
+    <nav class="navbar">
+      <a href="#home" class="logo">Haingura<span>Digital</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">&#9776;</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact" class="nav-cta">Contact Me</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="hero-small">Hello, I'm Benedictus Haingura</p>
+        <h1>I build professional websites for businesses in Namibia.</h1>
+        <p class="hero-desc">
+          Clean, fast and mobile-friendly websites that help your business
+          look credible and reach more customers.
+        </p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary">Get a Website</a>
+          <a href="#projects" class="btn btn-outline">See My Work</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-photo">
+          <!-- Add your photo to the images folder and keep this name, or change it -->
+          <img src="images/profile.jpg" alt="Benedictus Haingura Katanga Tamu">
+        </div>
+        <div class="about-text">
+          <p>
+            I'm Benedictus Haingura Katanga Tamu, a web developer based in
+            Windhoek, Namibia. I'm self-taught, and I love turning ideas into
+            clean, working websites.
+          </p>
+          <p>
+            Through Haingura Digital, I help small businesses and organisations
+            get an online presence that looks professional and works well on
+            every phone and computer.
+          </p>
+          <p>
+            I work with HTML, CSS, JavaScript, GitHub, Supabase and Netlify.
+          </p>
+          <div class="skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Supabase</span>
+            <span>GitHub</span>
+            <span>Netlify</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section section-alt">
+      <h2 class="section-title">What I Offer</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Business Websites</h3>
+          <p>A professional website for your company that shows who you are, what you do and how to reach you.</p>
+        </div>
+        <div class="card">
+          <h3>Website Redesign</h3>
+          <p>Is your current website outdated or hard to use? I can give it a fresh, modern look.</p>
+        </div>
+        <div class="card">
+          <h3>Portfolio &amp; Personal Sites</h3>
+          <p>A personal profile website to present yourself, your work and your skills online.</p>
+        </div>
+        <div class="card">
+          <h3>Web Apps with Databases</h3>
+          <p>Websites that store and display data, such as sign-ups, records, dashboards and graphs.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <h2 class="section-title">My Work</h2>
+      <div class="cards">
+        <div class="card project">
+          <h3>Website for Martin</h3>
+          <p>My first client project: a complete website designed and built from scratch.</p>
+          <!-- Replace # with the live link when ready -->
+          <a href="#" class="card-link">View project &rarr;</a>
+        </div>
+        <div class="card project">
+          <h3>Business Website Redesign</h3>
+          <p>A redesign concept for a Windhoek facilities management company's website.</p>
+          <a href="#" class="card-link">View project &rarr;</a>
+        </div>
+        <div class="card project">
+          <h3>Coming Soon</h3>
+          <p>More projects are on the way. Your business could be next.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-alt">
+      <h2 class="section-title">Let's Work Together</h2>
+      <p class="section-sub">Tell me about your business and what you need. I'll get back to you.</p>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p><strong>Location:</strong> Windhoek, Namibia</p>
+          <!-- Replace with your real details -->
+          <p><strong>Email:</strong> <a href="mailto:bhaingura95@gmail.com">bhaingura95@gmail.com</a></p>
+          <p><strong>WhatsApp:</strong> <a href="https://wa.me/264817952583" target="_blank" rel="noopener">+264 81 795 2583</a></p>
+        </div>
+
+        <!-- Works automatically once the site is on Netlify -->
+        <form class="contact-form" name="contact" method="POST" data-netlify="true">
+          <input type="hidden" name="form-name" value="contact">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">Your email</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 Haingura Digital. All rights reserved.</p>
+    <p>Windhoek, Namibia</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
